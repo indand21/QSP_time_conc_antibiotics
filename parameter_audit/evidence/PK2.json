@@ -1,0 +1,612 @@
+﻿{
+  "sources": {
+    "B01": {
+      "title": "Zithromax for injection, US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3b631aa1-2d46-40bc-a614-d698301ea4f9",
+      "locator": "Sections 2.1–2.3 and 12.3, distribution and excretion",
+      "context": "Adults receiving IV azithromycin. PK summary includes oral and IV data."
+    },
+    "B02": {
+      "title": "Clarithromycin 500 mg for infusion, UK SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/9235/smpc",
+      "locator": "Sections 4.2, 5.2 and 6.6",
+      "context": "Adult IV dosing and nonlinear parent and metabolite PK. Additional route-specific comparator."
+    },
+    "B03": {
+      "title": "Cleocin Phosphate injection, US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=184acaee-6129-479e-850f-d89575b8b391",
+      "locator": "Clinical pharmacology, excretion, adult dosage, dilution for IV use and infusion rates",
+      "context": "Parenteral clindamycin phosphate, with PK for active clindamycin."
+    },
+    "B04": {
+      "title": "Levofloxacin injection, US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=17bcb105-91ff-4240-bba4-29d80001bbe4",
+      "locator": "Sections 2.1 and 12.3, Tables 1 and 8 and infusion footnotes",
+      "context": "Adult dosing and healthy volunteers aged 18–54 years for the 750 mg IV rows."
+    },
+    "B05": {
+      "title": "Moxifloxacin injection, US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=a4e28b09-714b-46e7-b4e6-0163cad78fc5",
+      "locator": "Sections 2.1, 2.2 and 12.3, Tables 1 and 7, distribution and excretion",
+      "context": "Adult IV formulation. Table 7 includes single and repeated 400 mg doses."
+    },
+    "B06": {
+      "title": "Ciprofloxacin injection, US prescribing information",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=cbbbf939-3219-4515-a48e-ca264daa4d07&type=display",
+      "locator": "Adult dosing in section 2 and PK in section 12.3, Table 10 and elimination",
+      "context": "IV regimen for adult nosocomial pneumonia and systemic clearance after infusion."
+    },
+    "B07": {
+      "title": "Vancomycin hydrochloride for injection, US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3e041ec6-811b-4f26-9303-959cb09d5f57",
+      "locator": "Clinical pharmacology and Dosage and administration, adults with normal renal function",
+      "context": "Generic IV label. The adult dosage section gives both time and rate recommendations."
+    },
+    "B08": {
+      "title": "Gatti et al. Clindamycin bioavailability and pharmacokinetics, 1993",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8517703/",
+      "locator": "Abstract, IV clearance and steady-state distribution volume",
+      "context": "Crossover study of 16 healthy volunteers and 16 patients with AIDS. The 600 mg IV infusion lasted 25 minutes."
+    },
+    "B09": {
+      "title": "Matzke et al. Vancomycin pharmacokinetics by renal function, 1984",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6732213/",
+      "locator": "Abstract, renal strata and regression of serum clearance on creatinine clearance",
+      "context": "Single IV dose in 56 patients. Only seven had creatinine clearance above 60 mL/min."
+    },
+    "B10": {
+      "title": "Safety, toleration, and pharmacokinetics of intravenous azithromycin, 1996",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8913468/",
+      "locator": "Abstract, mean pharmacokinetic parameters",
+      "context": "Healthy men, single 1–4 g IV infusions over two hours. Independent high-dose comparator."
+    },
+    "B11": {
+      "title": "Intravenous clarithromycin in critically ill adults, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12189505/",
+      "locator": "Table 2, fixed effects, and discussion of steady-state volume",
+      "context": "Two-compartment analysis of 19 critically ill adults. Population differs from the reference adult. Additional comparator."
+    },
+    "B12": {
+      "title": "Chu et al. Single ascending oral doses of clarithromycin, 1992",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1489187/",
+      "locator": "Abstract, dose-dependent terminal disposition",
+      "context": "39 healthy men in an oral dose escalation study. No IV arm."
+    },
+    "B13": {
+      "title": "Stass et al. Single ascending doses of moxifloxacin, 1998",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9687407/",
+      "locator": "Abstract, study design",
+      "context": "Healthy volunteers receiving oral moxifloxacin. No direct IV compartment estimates used here."
+    },
+    "B14": {
+      "title": "Forrest et al. Pharmacodynamics of intravenous ciprofloxacin, 1993",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8517694/",
+      "locator": "Abstract, participants and dosage range",
+      "context": "74 seriously ill patients receiving IV ciprofloxacin. Clinical PK/PD study rather than a healthy reference cohort."
+    },
+    "B15": {
+      "title": "Fish and Chow. Clinical pharmacokinetics of levofloxacin, 1997",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9068926/",
+      "locator": "Abstract, disposition model and oral versus IV dosing",
+      "context": "Review covering oral and IV levofloxacin and two-compartment disposition."
+    },
+    "B16": {
+      "title": "Protein binding of clindamycin by intravascular microdialysis, 2021",
+      "url": "https://academic.oup.com/jac/article/76/8/2106/6273059",
+      "locator": "Abstract results on unbound and total AUC and introduction on reported protein binding",
+      "context": "Six healthy volunteers after a single 900 mg IV infusion. Independent corroboration."
+    },
+    "B17": {
+      "title": "Ciprofloxacin 500 mg film-coated tablets, UK SmPC",
+      "url": "https://www.medicines.org.uk/emc/product/7257/smpc",
+      "locator": "Section 5.2, distribution",
+      "context": "Oral product summary describing steady-state distribution. Additional general comparator."
+    },
+    "B18": {
+      "title": "Baxter Canada. Clindamycin injection in 5% dextrose, product monograph",
+      "url": "https://www.baxter.ca/sites/g/files/ebysai1431/files/2019-02/Clindamycin_EN.pdf#page=20",
+      "locator": "Table 10, mean peak and trough concentrations for 600 mg IV every 8 h",
+      "context": "Canadian IV comparator reporting a 30-minute infusion. Additional corroboration of the nominal regimen."
+    },
+    "B19": {
+      "title": "Preston et al. Population pharmacokinetics of levofloxacin, 1998",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9593134/",
+      "locator": "Abstract, two-compartment population means",
+      "context": "272 patients with serious community-acquired infections. Parameter means are population summaries."
+    },
+    "B20": {
+      "title": "Cipro tablets and suspension, US prescribing information",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=888dc7f9-ad9c-4c00-8d50-8ddfd9bd27c0",
+      "locator": "Section 12.3, distribution and elimination",
+      "context": "Oral label cited for protein binding and to distinguish renal from total clearance."
+    },
+    "B21": {
+      "title": "Zmax oral suspension, US prescribing information",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=c61229e8-75cb-4776-9883-c5630bc38a32&type=display",
+      "locator": "Section 12.3, distribution",
+      "context": "Oral azithromycin. Comparator for apparent volume only."
+    },
+    "B22": {
+      "title": "Foulds et al. Azithromycin in human serum and tissues, 1990",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2154441/",
+      "locator": "Abstract, oral bioavailability and serum exposure",
+      "context": "Human oral exposure and tissue penetration data. No direct support identified for the modeled compartment split."
+    },
+    "B23": {
+      "title": "Clinical pharmacokinetics of vancomycin, 1986",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3530582/",
+      "locator": "Abstract, adult central and steady-state volumes and terminal phase",
+      "context": "Parenteral PK review describing triexponential disposition. Independent comparator."
+    },
+    "B24": {
+      "title": "Dose-ranging pharmacokinetic study of IV ciprofloxacin, 1992",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1606348/",
+      "locator": "Abstract, interventions and results for CL, Vss and half-life",
+      "context": "Healthy men aged 18–40, single 200, 300 and 400 mg IV doses over 30 minutes. Independent comparator."
+    },
+    "B25": {
+      "title": "KLACID New Zealand data sheet, Medsafe",
+      "url": "https://www.medsafe.govt.nz/profs/Datasheet/k/Klacidtabsuspivinj.pdf",
+      "locator": "Section 5.2, pp. 21, 23 and 25",
+      "context": "Single and multiple IV infusions of clarithromycin and in vitro human plasma binding. Parent and 14-hydroxy metabolite have distinct kinetics."
+    }
+  },
+  "drugs": {
+    "Azithromycin": {
+      "CL": [
+        "Assumed",
+        "Moderate",
+        "Mean apparent CL 630 mL/min or 37.8 L/h after single 500 mg oral and IV doses",
+        "The value rounds the cited benchmark to whole L/h. The registry compares values without documenting an explicit rounding rule.",
+        "B01"
+      ],
+      "Vc": [
+        "Assumed",
+        "Low",
+        "No comparable estimate located",
+        "The reported distribution volume does not identify a central compartment.",
+        "B01 B10 B22"
+      ],
+      "Vp": [
+        "Assumed",
+        "Low",
+        "No comparable estimate located",
+        "The peripheral volume split lacks direct support.",
+        "B01 B10 B22"
+      ],
+      "Q": [
+        "Assumed",
+        "Low",
+        "No comparable estimate located",
+        "The cited sources do not establish this exchange clearance.",
+        "B01 B10 B22"
+      ],
+      "fu": [
+        "Assumed",
+        "Moderate",
+        "Serum binding decreases from 51% to 7% across 0.02 to 2 µg/mL, implying fu 0.49–0.93",
+        "The registry calls 0.70 the midpoint. The exact midpoint is 0.71 and binding varies with concentration.",
+        "B01"
+      ],
+      "infusion_duration": [
+        "Direct",
+        "High",
+        "1 h at 2 mg/mL for 500 mg IV",
+        "The labeled one-hour option matches the reference infusion. The grid generalizes it across doses.",
+        "B01"
+      ],
+      "daily_dose": [
+        "Direct",
+        "High",
+        "500 mg IV once daily in adults with community-acquired pneumonia",
+        "Exact daily amount in the initial IV phase.",
+        "B01"
+      ],
+      "Vss": [
+        "Derived",
+        "High",
+        "Mean IV Vss 33.3 L/kg at higher doses. Apparent oral Vss 31.1 L/kg",
+        "Calculated as Vc + Vp. The registry's 31.1 L/kg comparator is an apparent oral volume. The high-dose IV study gives 2331 L at 70 kg.",
+        "B10 B21"
+      ],
+      "t12_beta": [
+        "Derived",
+        "High",
+        "Terminal half-life 68 h in the 500 mg label summary, mean 69 h in the high-dose IV study",
+        "Calculated from the slower PK eigenvalue. Close agreement does not validate the individual volumes or Q.",
+        "B01 B10"
+      ]
+    },
+    "Clarithromycin": {
+      "CL": [
+        "Assumed",
+        "Low",
+        "B25 single 500 mg IV parent mean AUC 22.29 mg·h/L. Dose divided by mean AUC is 22.43 L/h. ICU fixed effect 8.17 L/h per 70 kg in B11.",
+        "A ratio of means provides a rough comparison only. The observed nonlinear PK and different ICU population leave the fixed 30 L/h unsupported by these sources.",
+        "B25 B02 B11 B12"
+      ],
+      "Vc": [
+        "Assumed",
+        "Low",
+        "IV population V1 estimate 25.7 L per 70 kg in critically ill adults",
+        "The separate ICU model supplies no justification for the 120 L input in a healthy adult.",
+        "B11 B12"
+      ],
+      "Vp": [
+        "Assumed",
+        "Low",
+        "IV population V2 estimate 60.6 per 70 kg in critically ill adults, interpreted as L",
+        "Table 2 prints L/h for V2, inconsistent with volume. The reported Vss and V1 imply 60.6 L. The source does not support 130 L.",
+        "B11"
+      ],
+      "Q": [
+        "Assumed",
+        "Low",
+        "IV population Q estimate 62 L/h per 70 kg in critically ill adults",
+        "The separate ICU estimate does not support the reference value of 35 L/h.",
+        "B11"
+      ],
+      "fu": [
+        "Derived",
+        "Moderate",
+        "Human plasma binding about 70% over 0.45–4.5 µg/mL in B25. UK IV product information B02 reports 80% at therapeutic levels.",
+        "The registry uses 1 − 0.70 = 0.30, independently corroborated by B25. B02 implies 0.20. Neither establishes a constant fraction across the entire grid.",
+        "B25 B02"
+      ],
+      "infusion_duration": [
+        "Direct",
+        "High",
+        "60 minutes for a 500 mg IV infusion",
+        "Exact support in a UK IV label located during review. The cited oral paper is not the source of infusion timing.",
+        "B02 B12"
+      ],
+      "daily_dose": [
+        "Direct",
+        "High",
+        "1 g/day in two 500 mg IV doses",
+        "The UK IV label corroborates the daily amount. Biaxin oral data alone cannot establish it for IV use.",
+        "B02 B12"
+      ],
+      "Vss": [
+        "Derived",
+        "High",
+        "IV Vss 86.3 L per 70 kg in the ICU population analysis",
+        "Calculated as Vc + Vp. No matched support for the cited 200–400 L range in the reviewed IV sources.",
+        "B02 B11 B12"
+      ],
+      "t12_beta": [
+        "Derived",
+        "High",
+        "Mean IV parent half-life 3.8 h after a single 500 mg dose and 5.3 h after repeated dosing in B25.",
+        "The model terminal half-life exceeds both IV means. Parent-drug and metabolite half-lives must be distinguished.",
+        "B25 B02"
+      ]
+    },
+    "Clindamycin": {
+      "CL": [
+        "Assumed",
+        "Moderate",
+        "Healthy IV mean ± SD 0.27 ± 0.06 L/h/kg or 18.9 ± 4.2 L/h at 70 kg",
+        "Gatti reports plasma clearance, not isolated hepatic clearance. The nominal 15 L/h is closer to the AIDS group mean of 0.21 L/h/kg.",
+        "B08"
+      ],
+      "Vc": [
+        "Assumed",
+        "Low",
+        "No comparable estimate located",
+        "The reported distribution volume does not identify a central compartment.",
+        "B03 B08"
+      ],
+      "Vp": [
+        "Assumed",
+        "Low",
+        "No comparable estimate located",
+        "The peripheral volume split lacks direct support.",
+        "B03 B08"
+      ],
+      "Q": [
+        "Assumed",
+        "Low",
+        "No comparable estimate located",
+        "The cited sources do not establish this exchange clearance.",
+        "B03 B08"
+      ],
+      "fu": [
+        "Assumed",
+        "Moderate",
+        "Unbound to total AUC over 8 h, mean ± SD 14.7 ± 3.1% by microdialysis and 13.9 ± 1.8% by ultrafiltration",
+        "The 85% binding assumption has independent support as an approximation. Binding is saturable. The 40–94% range appears in the study introduction and was not located in the cited US label.",
+        "B03 B16"
+      ],
+      "infusion_duration": [
+        "Direct",
+        "High",
+        "600 mg IV over 30 min every 8 h in the Canadian monograph",
+        "B18 supports 30 min for the 600 mg reference infusion. Gatti used 25 min. At 1,800 mg in 30 min the hypothetical single daily schedule gives 60 mg/min, above the B03 recommendation of 30 mg/min.",
+        "B08 B18 B03"
+      ],
+      "daily_dose": [
+        "Derived",
+        "High",
+        "600 mg every 8 h gives 1800 mg/day",
+        "The registry documents this schedule. The Canadian monograph corroborates it and the US severe infection range is 1200–2700 mg/day.",
+        "B03 B18"
+      ],
+      "Vss": [
+        "Derived",
+        "High",
+        "Healthy IV mean ± SD 0.79 ± 0.13 L/kg or 55.3 ± 9.1 L at 70 kg",
+        "Calculated as Vc + Vp. Close to the reported healthy mean. The two compartment volumes are not individually established.",
+        "B08"
+      ],
+      "t12_beta": [
+        "Derived",
+        "High",
+        "Mean adult serum elimination half-life about 3 h for active clindamycin",
+        "Calculated from the slower PK eigenvalue. Comparable to the labeled active compound. The phosphate precursor has a much shorter half-life.",
+        "B03"
+      ]
+    },
+    "Levofloxacin": {
+      "CL": [
+        "Assumed",
+        "Moderate",
+        "Mean ± SD 126 ± 37 mL/min or 7.56 ± 2.22 L/h at 750 mg IV daily. Preston population mean 9.27 L/h",
+        "The registry cites a broader label summary of 144–226 mL/min. Neither the regimen-specific mean nor Preston equals 9.5 L/h.",
+        "B04 B19"
+      ],
+      "Vc": [
+        "Assumed",
+        "Moderate",
+        "Preston mean V1 0.836 L/kg or 58.5 L at 70 kg",
+        "The 55 L input is close to this scaled patient estimate. The source does not supply that exact value.",
+        "B19"
+      ],
+      "Vp": [
+        "Assumed",
+        "Low",
+        "No comparable estimate located",
+        "Preston reports exchange rate constants. The 40 L split is not a reported peripheral mean.",
+        "B04 B19"
+      ],
+      "Q": [
+        "Assumed",
+        "Low",
+        "No comparable estimate located",
+        "Preston mean outward and return rates are 0.487 and 0.647 per hour. The registry implies 0.273 and 0.375 per hour from Q/Vc and Q/Vp.",
+        "B19"
+      ],
+      "fu": [
+        "Assumed",
+        "Moderate",
+        "24–38% serum binding in vitro, equivalent to fu 0.62–0.76",
+        "The model uses one nominal value within a range across species.",
+        "B04 B15"
+      ],
+      "infusion_duration": [
+        "Assumed",
+        "Low",
+        "90 min for 750 mg IV. The 60 min label option applies to 250 and 500 mg",
+        "The one-hour input conflicts with the labeled infusion for the full daily amount given once.",
+        "B04"
+      ],
+      "daily_dose": [
+        "Direct",
+        "High",
+        "750 mg IV every 24 h for selected adult indications including nosocomial pneumonia",
+        "The reference daily amount matches the label. Its modeled infusion time differs.",
+        "B04"
+      ],
+      "Vss": [
+        "Derived",
+        "High",
+        "Mean ± SD Vd 80 ± 27 L for 750 mg IV daily. General label range of means 74–112 L",
+        "Calculated as Vc + Vp. The label reports distribution volume without specifying steady-state volume for this row.",
+        "B04"
+      ],
+      "t12_beta": [
+        "Derived",
+        "High",
+        "Mean ± SD 7.9 ± 1.9 h for 750 mg IV daily",
+        "Calculated from the slower PK eigenvalue. Close to the regimen-specific mean.",
+        "B04"
+      ]
+    },
+    "Moxifloxacin": {
+      "CL": [
+        "Assumed",
+        "Moderate",
+        "Mean ± SD apparent total clearance 12 ± 2 L/h in B05.",
+        "The numerical match supports the selected value. The summary discusses oral and IV doses together without assigning the estimate to an IV-only cohort. Stass studied oral doses.",
+        "B05 B13"
+      ],
+      "Vc": [
+        "Assumed",
+        "Low",
+        "No comparable estimate located",
+        "The reported distribution volume does not identify a central compartment.",
+        "B05 B13"
+      ],
+      "Vp": [
+        "Assumed",
+        "Low",
+        "No comparable estimate located",
+        "The peripheral volume split lacks direct support.",
+        "B05 B13"
+      ],
+      "Q": [
+        "Assumed",
+        "Low",
+        "No comparable estimate located",
+        "The cited sources do not establish this exchange clearance.",
+        "B05 B13"
+      ],
+      "fu": [
+        "Assumed",
+        "Moderate",
+        "30–50% serum binding, equivalent to fu 0.50–0.70",
+        "The selected midpoint is consistent with the label. The registry does not document how the point value was chosen.",
+        "B05"
+      ],
+      "infusion_duration": [
+        "Direct",
+        "High",
+        "60 min for 400 mg IV",
+        "Exact match for the reference dose. Other simulated amounts retain this time by assumption.",
+        "B05"
+      ],
+      "daily_dose": [
+        "Direct",
+        "High",
+        "400 mg IV every 24 h",
+        "The daily input matches the IV prescribing information.",
+        "B05"
+      ],
+      "Vss": [
+        "Derived",
+        "High",
+        "Label distribution volume 1.7–2.7 L/kg, equivalent to 119–189 L at 70 kg",
+        "Calculated as Vc + Vp. The reported range is for general distribution volume. It does not identify Vss or either compartment.",
+        "B05"
+      ],
+      "t12_beta": [
+        "Derived",
+        "High",
+        "Plasma mean ± SD 12 ± 1.3 h. Single-dose IV study means span 8.2–15.4 h",
+        "Calculated from the slower PK eigenvalue. The model value falls within the range of IV study means. The cited Stass study administered oral doses.",
+        "B05 B13"
+      ]
+    },
+    "Ciprofloxacin": {
+      "CL": [
+        "Assumed",
+        "Low",
+        "IV label total CL about 35 L/h and renal CL about 22 L/h. Healthy IV dose-group mean total CL 36–41 L/h",
+        "The registry's 26 L/h lies below both IV benchmarks. The 300 mL/min estimate in the oral label is renal clearance and does not substantiate total CL of 24–32 L/h.",
+        "B06 B20 B24"
+      ],
+      "Vc": [
+        "Assumed",
+        "Low",
+        "No comparable estimate located",
+        "The reported distribution volume does not identify a central compartment.",
+        "B06 B14 B24"
+      ],
+      "Vp": [
+        "Assumed",
+        "Low",
+        "No comparable estimate located",
+        "The peripheral volume split lacks direct support.",
+        "B06 B14 B24"
+      ],
+      "Q": [
+        "Assumed",
+        "Low",
+        "No comparable estimate located",
+        "The cited sources do not establish this exchange clearance.",
+        "B06 B14 B24"
+      ],
+      "fu": [
+        "Assumed",
+        "Moderate",
+        "US oral label serum binding 20–40%, implying fu 0.60–0.80",
+        "The 0.70 value is consistent with the midpoint. No direct measurement of a fixed 0.70 was identified.",
+        "B20"
+      ],
+      "infusion_duration": [
+        "Direct",
+        "High",
+        "60 min for a 400 mg IV infusion",
+        "This reference infusion is directly documented. Fixed timing across the grid is an assumption.",
+        "B06"
+      ],
+      "daily_dose": [
+        "Derived",
+        "High",
+        "400 mg IV every 8 h for adult nosocomial pneumonia gives 1200 mg/day",
+        "The registry states the three-dose schedule. The injection label corroborates it.",
+        "B06 B14"
+      ],
+      "Vss": [
+        "Derived",
+        "High",
+        "Healthy IV dose-group mean Vss 146–169 L. UK product information 2–3 L/kg",
+        "Calculated as Vc + Vp. The model sum is compatible with the healthy IV means. The data do not identify the central and peripheral split.",
+        "B17 B24"
+      ],
+      "t12_beta": [
+        "Derived",
+        "High",
+        "IV label about 5–6 h. Healthy IV dose-group means 3.5–3.7 h. Oral label about 4 h",
+        "Calculated from the slower PK eigenvalue. The original report's four-hour comparator aligns with the oral product summary. IV reference values differ by source.",
+        "B06 B20 B24"
+      ]
+    },
+    "Vancomycin": {
+      "CL": [
+        "Assumed",
+        "Moderate",
+        "Label mean CL 0.058 L/kg/h or 4.06 L/h at 70 kg. Matzke regression predicts 4.35 L/h at creatinine clearance 100 mL/min",
+        "The registry's 4.5 L/h approximates both benchmarks. Matzke predicts 3.66 + 0.689 × 100 mL/min before conversion.",
+        "B07 B09"
+      ],
+      "Vc": [
+        "Assumed",
+        "Low",
+        "Review estimate approximately 0.15 L/kg or 10.5 L at 70 kg in a triexponential model",
+        "The review uses a different structure. It does not establish a two-compartment central volume of 25 L.",
+        "B23"
+      ],
+      "Vp": [
+        "Assumed",
+        "Low",
+        "No comparable estimate located",
+        "The peripheral volume split lacks direct support.",
+        "B07 B09 B23"
+      ],
+      "Q": [
+        "Assumed",
+        "Low",
+        "No comparable estimate located",
+        "The cited sources do not establish this exchange clearance.",
+        "B07 B09 B23"
+      ],
+      "fu": [
+        "Derived",
+        "High",
+        "About 55% serum binding by ultrafiltration at 10–100 µg/mL",
+        "The registry explicitly uses 1 − 0.55 = 0.45. The IV label supports the benchmark in this concentration range.",
+        "B07"
+      ],
+      "infusion_duration": [
+        "Assumed",
+        "Low",
+        "B07 recommends at least 60 min and a rate no higher than 10 mg/min in adults.",
+        "The PK section describes 1 g in 60 min. At 1 g or 2 g the fixed 60 min in the model exceeds the rate recommended in the dosing section.",
+        "B07"
+      ],
+      "daily_dose": [
+        "Direct",
+        "High",
+        "2 g/day IV in adults with normal renal function, including 1 g every 12 h",
+        "The daily amount and reference split appear in the label. Other simulated intervals are experimental.",
+        "B07"
+      ],
+      "Vss": [
+        "Derived",
+        "High",
+        "Matzke Vss 0.72–0.90 L/kg across renal groups, equivalent to 50.4–63 L at 70 kg. Review Vss 0.39–0.97 L/kg",
+        "Calculated as Vc + Vp. The model sum is near the lower Matzke value. The IV label's distribution coefficient of 0.3–0.43 L/kg is not specified as Vss.",
+        "B07 B09 B23"
+      ],
+      "t12_beta": [
+        "Derived",
+        "High",
+        "Label mean 4–6 h in normal renal function. Matzke mean 9.1 h for seven patients with creatinine clearance above 60 mL/min",
+        "Calculated from the slower PK eigenvalue. The model half-life exceeds the label summary. The closer Matzke estimate is from a small subgroup with broader renal function.",
+        "B07 B09"
+      ]
+    }
+  }
+}
+

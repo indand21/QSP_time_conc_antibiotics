@@ -1,0 +1,138 @@
+{
+  "sources": {
+    "M01": {
+      "title": "EUCAST. Breakpoint tables for interpretation of MICs and zone diameters. Version 16.1, 2026.",
+      "url": "https://www.eucast.org/fileadmin/eucast/pdf/breakpoints/v_16.1_Breakpoint_Tables.pdf",
+      "locator": "Printed pages 4–5, general notes 6–15. Enterobacterales pp. 15–18, Pseudomonas spp. pp. 21–23, Staphylococcus spp. pp. 36–37 and Streptococcus pneumoniae pp. 51–52. Each benchmark cites the corresponding drug row. PDF page numbers are two higher.",
+      "context": "EUCAST human bacterial tables effective 24 June 2026. S indicates susceptibility at standard exposure, I at increased exposure and R resistance. The 0.001 mg/L placeholder excludes routine S reporting. Bracketed values help detect acquired resistance. The low rating applies to isolate-specific support for the assumed MIC."
+    }
+  },
+  "drugs": {
+    "Ceftazidime": {
+      "MIC": [
+        "Assumed",
+        "Low",
+        "Enterobacterales p. 16, S ≤1 and R >4 mg/L. P. aeruginosa p. 22, S ≤0.001 and R >8 mg/L.",
+        "The assumed 1 mg/L equals the Enterobacterales S limit and falls in the P. aeruginosa I range.",
+        "M01"
+      ]
+    },
+    "Piperacillin-Tazobactam": {
+      "MIC": [
+        "Assumed",
+        "Low",
+        "Enterobacterales p. 15, S ≤8 and R >8 mg/L. P. aeruginosa p. 21, S ≤0.001 and R >16 mg/L. Notes 5 and 1 specify fixed tazobactam at 4 mg/L.",
+        "The assumed 4 mg/L refers to piperacillin and maps to S for Enterobacterales and I for P. aeruginosa. The assay condition cannot establish full inhibitor activity in the simulation.",
+        "M01"
+      ]
+    },
+    "Meropenem": {
+      "MIC": [
+        "Assumed",
+        "Low",
+        "Enterobacterales p. 17 and P. aeruginosa p. 22, S ≤2 mg/L. R >8 mg/L outside meningitis and >2 mg/L in meningitis.",
+        "The assumed 0.5 mg/L lies below both S limits. Enterobacterales carbapenem note 1 cautions that carbapenemase production can impair response even within the S range.",
+        "M01"
+      ]
+    },
+    "Gentamicin": {
+      "MIC": [
+        "Assumed",
+        "Low",
+        "Enterobacterales p. 18, urinary origin S ≤2 mg/L and systemic (2) mg/L. P. aeruginosa p. 23, insufficient evidence (IE) for both indications.",
+        "The assumed 1 mg/L fits the urinary Enterobacterales S range. The bracketed systemic value does not establish susceptibility. No numerical P. aeruginosa breakpoint applies.",
+        "M01"
+      ]
+    },
+    "Tobramycin": {
+      "MIC": [
+        "Assumed",
+        "Low",
+        "Enterobacterales p. 18 and P. aeruginosa p. 23, urinary origin S ≤2 mg/L and systemic (2) mg/L. See aminoglycoside note 1.",
+        "The assumed 1 mg/L is within the urinary S range for both groups. The bracketed systemic value does not establish susceptibility.",
+        "M01"
+      ]
+    },
+    "Azithromycin": {
+      "MIC": [
+        "Assumed",
+        "Low",
+        "S. pneumoniae p. 52, S ≤0.25 mg/L. Staphylococci p. 37, S ≤2 mg/L. Both macrolide tables refer to erythromycin screening in note 1.",
+        "The assumed 0.125 mg/L is one twofold dilution below the pneumococcal S limit. Other respiratory Gram-positive species require their own criteria.",
+        "M01"
+      ]
+    },
+    "Clindamycin": {
+      "MIC": [
+        "Assumed",
+        "Low",
+        "S. aureus p. 37, S ≤0.25 and R >0.25 mg/L. Staphylococcal lincosamide note 2 addresses inducible resistance.",
+        "The assumed 0.125 mg/L lies within the S range only if inducible resistance is absent. The registry contains no isolate phenotype.",
+        "M01"
+      ]
+    },
+    "Levofloxacin": {
+      "MIC": [
+        "Assumed",
+        "Low",
+        "Enterobacterales p. 17, S ≤0.5 and R >1 mg/L. S. pneumoniae p. 51, S ≤0.001 and R >2 mg/L.",
+        "The assumed 0.5 mg/L equals the Enterobacterales S limit but lies in the pneumococcal I range.",
+        "M01"
+      ]
+    },
+    "Ciprofloxacin": {
+      "MIC": [
+        "Assumed",
+        "Low",
+        "Enterobacterales p. 17, general nonmeningitis S ≤0.25 mg/L, meningitis S ≤0.125 mg/L and Salmonella spp. S ≤0.06 mg/L. P. aeruginosa p. 23, S ≤0.001 and R >0.5 mg/L.",
+        "The assumed 0.25 mg/L equals the general Enterobacterales S limit. It falls in I for P. aeruginosa and exceeds the R thresholds for Salmonella spp. and Enterobacterales meningitis.",
+        "M01"
+      ]
+    },
+    "Vancomycin": {
+      "MIC": [
+        "Assumed",
+        "Low",
+        "S. aureus p. 36, S ≤2 and R >2 mg/L. Glycopeptide note 1 specifies broth microdilution because MICs vary by method.",
+        "The assumed 1 mg/L is below the S limit. Methicillin resistance alone cannot establish an isolate’s vancomycin MIC.",
+        "M01"
+      ]
+    },
+    "Cefepime": {
+      "MIC": [
+        "Assumed",
+        "Low",
+        "Enterobacterales p. 16, S ≤1 and R >4 mg/L. P. aeruginosa p. 22, S ≤0.001 and R >8 mg/L.",
+        "The assumed 1 mg/L equals the Enterobacterales S limit and falls in the P. aeruginosa I range.",
+        "M01"
+      ]
+    },
+    "Amikacin": {
+      "MIC": [
+        "Assumed",
+        "Low",
+        "Enterobacterales p. 18, urinary origin S ≤8 mg/L and systemic (8) mg/L. P. aeruginosa p. 23, urinary origin S ≤16 mg/L and systemic (16) mg/L.",
+        "The assumed 4 mg/L lies below both urinary S limits. The bracketed systemic values do not establish susceptibility.",
+        "M01"
+      ]
+    },
+    "Moxifloxacin": {
+      "MIC": [
+        "Assumed",
+        "Low",
+        "S. pneumoniae p. 51, S ≤0.5 mg/L. Enterobacterales p. 17, S ≤0.25 mg/L excluding Morganella morganii, Proteus spp. and Serratia spp.",
+        "The assumed 0.25 mg/L equals the S limit for eligible Enterobacterales and is half the pneumococcal S limit. The registry range combines distinct organism criteria.",
+        "M01"
+      ]
+    },
+    "Clarithromycin": {
+      "MIC": [
+        "Assumed",
+        "Low",
+        "S. pneumoniae p. 52, S ≤0.25 mg/L. S. aureus p. 37, S ≤1 mg/L. Both macrolide tables refer to erythromycin screening in note 1.",
+        "The assumed 0.25 mg/L equals the pneumococcal S limit and is below the staphylococcal S limit. No isolate MIC was reported.",
+        "M01"
+      ]
+    }
+  }
+}

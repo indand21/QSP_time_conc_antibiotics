@@ -1,0 +1,587 @@
+{
+  "sources": {
+    "A01": {
+      "title": "FORTAZ US prescribing information, DailyMed",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=78982c98-7866-49f1-989f-a289c4242358&type=display",
+      "locator": "Clinical Pharmacology, Table 1 and accompanying text. Dosage and Administration, Table 3.",
+      "context": "Adult IV dosing and pharmacokinetics in normal volunteers. Brand named by the project."
+    },
+    "A02": {
+      "title": "ZOSYN US prescribing information, DailyMed",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8db6bd91-2106-4bfd-8cc8-38aaf1e18d17",
+      "locator": "Sections 2.2–2.4 and 12.3, Table 7, piperacillin rows.",
+      "context": "Multiple IV doses of the combination. The model uses only piperacillin. Brand named by the project."
+    },
+    "A03": {
+      "title": "Meropenem for injection, US prescribing information, DailyMed",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=b0075b72-c3cc-f844-e053-2a95a90a417f&type=display",
+      "locator": "Sections 2.1 and 12.3, Distribution and Elimination.",
+      "context": "Adult IV dosing and normal renal function. Generic label checked to corroborate the project’s MERREM citation."
+    },
+    "A04": {
+      "title": "Cefepime for injection and dextrose injection, US prescribing information, DailyMed",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=57517a0e-ec1b-4605-a7cc-7e3801158ec9",
+      "locator": "Sections 2.1 and 12.3, Tables 1 and 5 and Distribution.",
+      "context": "Adult IV dosing and healthy volunteer PK. Generic label used to corroborate MAXIPIME benchmarks."
+    },
+    "A05": {
+      "title": "Gentamicin sulfate in sodium chloride, US prescribing information, DailyMed",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=449c9a41-d61e-49fd-b5e3-d76f74b92acf",
+      "locator": "Clinical Pharmacology and Dosage and Administration, adults and intermittent IV administration.",
+      "context": "US IV formulation. The registry names the active ingredient without specifying a product."
+    },
+    "A06": {
+      "title": "Tobramycin injection, US prescribing information, DailyMed",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c5a005b0-7b6f-4e30-df92-9a20b1ca66a1",
+      "locator": "Clinical Pharmacology and Dosage and Administration, adult doses and IV administration.",
+      "context": "US injectable product. The project names the active ingredient without specifying a product."
+    },
+    "A07": {
+      "title": "Amikacin sulfate injection, US prescribing information, DailyMed",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f260ff2a-76a0-4672-9516-91c344b67890&type=display",
+      "locator": "Clinical Pharmacology, Intravenous Administration and pharmacokinetic studies. Dosage and Administration, normal renal function and IV administration.",
+      "context": "Normal adults and adult IV schedules. Generic label used to corroborate AMIKIN benchmarks."
+    },
+    "A08": {
+      "title": "Multiple-dose pharmacokinetics of ceftazidime and its influence on fecal flora",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC185321/",
+      "locator": "Abstract, two-compartment PK estimates.",
+      "context": "Independent comparator in eight healthy volunteers receiving IV ceftazidime. The project’s Bulitta 2009 paper concerns in vitro pharmacodynamics."
+    },
+    "A09": {
+      "title": "Bulitta et al. 2007. Systematic comparison of the population pharmacokinetics and pharmacodynamics of piperacillin in cystic fibrosis patients and healthy volunteers",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1913222/",
+      "locator": "Tables 2 and 3, healthy volunteers. Standard lean body mass of 53 kg for Table 3.",
+      "context": "Project reference 2 in parameter_validation.md. Estimates from piperacillin IV data, separate from the combination product label."
+    },
+    "A10": {
+      "title": "Meropenem product monograph, Health Canada Drug Product Database",
+      "url": "https://pdf.hres.ca/dpd_pm/00051886.PDF#page=16",
+      "locator": "Table 8, single 30-minute infusion, 1,000 mg row.",
+      "context": "Independent healthy adult volunteer comparison. The table reports dose-specific plasma clearance, distribution volume and half-life."
+    },
+    "A11": {
+      "title": "Clinical pharmacokinetics of gentamicin in various patient populations and consequences for optimal dosing for Gram-negative infections. An updated review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9349143/",
+      "locator": "Section 2.1, general adult population, and Table 1.",
+      "context": "Independent review of systemic gentamicin pharmacokinetics in adults with normal renal function, normalized to 70 kg."
+    },
+    "A12": {
+      "title": "Nahata et al. 1990. Evaluation of a controlled-released membrane infusion device for delivery of gentamicin",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2307027/",
+      "locator": "Abstract, pharmacokinetic results.",
+      "context": "Independent comparison from ten healthy adults, single IV dose through a study device."
+    },
+    "A13": {
+      "title": "Hennig et al. 2013. Population pharmacokinetics of tobramycin in patients with and without cystic fibrosis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23420517/",
+      "locator": "Abstract, model structure and covariates. See A14 for numerical coefficients.",
+      "context": "Project reference 8 in parameter_validation.md. IV tobramycin population analysis of adults and children with and without cystic fibrosis."
+    },
+    "A14": {
+      "title": "Bloomfield et al. 2016. Assessing predictive performance of published population pharmacokinetic models of intravenous tobramycin in pediatric patients",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4879400/",
+      "locator": "Table 1, model M2.",
+      "context": "Secondary tabulation of the adult and pediatric model. Values are coefficients at 70 kg lean body weight, distinct from 70 kg total weight."
+    },
+    "A15": {
+      "title": "Pharmacokinetic studies of tobramycin and gentamicin",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/4208289/",
+      "locator": "Abstract, steady concentrations with continuous infusion and calculated distribution volume.",
+      "context": "Independent comparison in healthy adults. Infusion rate divided by reported mean blood concentration provides an approximate blood clearance."
+    },
+    "A16": {
+      "title": "Bulitta et al. 2009. Development and qualification of a pharmacodynamic model for the pronounced inoculum effect of ceftazidime against Pseudomonas aeruginosa",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18852268/",
+      "locator": "Abstract, objectives and experimental design.",
+      "context": "Project reference 1 in parameter_validation.md. In vitro model, unsuitable as evidence for typical human clearance."
+    },
+    "A17": {
+      "title": "A dose-ranging study of gentamicin pharmacokinetics. Implications for extended interval aminoglycoside therapy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11304893/",
+      "locator": "Abstract, crossover study infusion duration.",
+      "context": "Independent corroboration in 12 healthy volunteers receiving IV gentamicin at three dose levels."
+    },
+    "A18": {
+      "title": "Population pharmacokinetic comparison and pharmacodynamic breakpoints of ceftazidime in cystic fibrosis patients and healthy volunteers",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2826012/",
+      "locator": "Table 3, NONMEM healthy volunteer column at 53 kg fat-free mass.",
+      "context": "Independent three-compartment fit with seven healthy volunteers receiving IV ceftazidime. Distinct from the project’s cited in vitro paper."
+    },
+    "A19": {
+      "title": "Evaluation by Monte Carlo simulation of the pharmacokinetics of two doses of meropenem administered intermittently or as a continuous infusion in healthy volunteers",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1087638/",
+      "locator": "Table 1, parameter means and standard deviations.",
+      "context": "Independent two-compartment analysis of 32 IV administrations in 16 healthy volunteers."
+    },
+    "A20": {
+      "title": "Intrapulmonary pharmacokinetics of cefepime and enmetazobactam in healthy volunteers",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7927813/",
+      "locator": "Table 2, Vcef and K12 and K21 rows.",
+      "context": "Independent IV combination study with three compartments for cefepime including epithelial lining fluid."
+    },
+    "A21": {
+      "title": "Population pharmacokinetic study of amikacin administered once or twice daily to febrile, severely neutropenic adults",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC105554/",
+      "locator": "Table 6, the two healthy volunteer rows only, references 14 and 13.",
+      "context": "Independent secondary tabulation of two-compartment estimates in groups of eight and six healthy volunteers receiving amikacin."
+    }
+  },
+  "drugs": {
+    "Ceftazidime": {
+      "CL": [
+        "Assumed",
+        "Moderate",
+        "Plasma clearance about 115 mL/min (6.90 L/h). Healthy volunteer estimate 116.4 mL/min per 70 kg.",
+        "The registry selects 6.5 L/h. Bulitta 2009 does not establish human PK.",
+        "A01 A08 A16"
+      ],
+      "Vc": [
+        "Assumed",
+        "Low",
+        "NONMEM central volume estimate 5.67 L.",
+        "The 10 L input differs from this three-compartment comparator. No reduction procedure was reported.",
+        "A18"
+      ],
+      "Vp": [
+        "Assumed",
+        "Low",
+        "NONMEM shallow and deep volumes 3.88 L and 3.13 L.",
+        "A single 8 L peripheral compartment cannot be traced to these distinct distribution spaces.",
+        "A18"
+      ],
+      "Q": [
+        "Assumed",
+        "Low",
+        "NONMEM intercompartmental estimates 27.9 and 2.57 L/h.",
+        "Neither three-compartment estimate directly identifies the single Q used here.",
+        "A18"
+      ],
+      "fu": [
+        "Assumed",
+        "Moderate",
+        "Protein binding under 10%, implying fu above 0.90.",
+        "A nominal 0.90 approximates the boundary of the label statement.",
+        "A01"
+      ],
+      "infusion_duration": [
+        "Assumed",
+        "Moderate",
+        "IV infusions over 20–30 min in the label PK study.",
+        "The registry chooses 30 min, the upper end of the reported interval.",
+        "A01"
+      ],
+      "daily_dose": [
+        "Derived",
+        "High",
+        "2 g IV every 8 h for specified severe infections.",
+        "Three doses of 2 g give 6,000 mg/day. Other intervals in the study are hypothetical.",
+        "A01"
+      ],
+      "Vss": [
+        "Derived",
+        "High",
+        "Reported Vss 21.2 L/100 kg, equivalent to 14.84 L at 70 kg by linear scaling.",
+        "The compartment sum of 18 L exceeds this independent point estimate.",
+        "A08"
+      ],
+      "t12_beta": [
+        "Derived",
+        "High",
+        "IV half-life about 1.9 h. Independent two-compartment estimate 110.5 min (1.84 h).",
+        "The model terminal phase is longer than both comparators.",
+        "A01 A08"
+      ]
+    },
+    "Piperacillin-Tazobactam": {
+      "CL": [
+        "Assumed",
+        "Moderate",
+        "Mean piperacillin CL 210 mL/min (12.6 L/h) after 4.5 g combination. Healthy volunteer median 11.7 L/h with piperacillin.",
+        "The 12 L/h setting is plausible but differs from both point estimates.",
+        "A02 A09"
+      ],
+      "Vc": [
+        "Assumed",
+        "Low",
+        "Population estimate 7.01 L at 53 kg lean mass.",
+        "The 10 L value differs from the cited standardized healthy volunteer model. No covariate mapping was supplied.",
+        "A09"
+      ],
+      "Vp": [
+        "Assumed",
+        "Low",
+        "Population estimate 3.37 L at 53 kg lean mass.",
+        "The selected 8 L exceeds the cited model estimate at its reference size.",
+        "A09"
+      ],
+      "Q": [
+        "Assumed",
+        "Low",
+        "Population estimate 12.8 L/h at 53 kg lean mass.",
+        "The selected 8 L/h does not reproduce the cited model at its reference size.",
+        "A09"
+      ],
+      "fu": [
+        "Derived",
+        "High",
+        "Approximately 30% bound.",
+        "One minus the label binding fraction yields 0.70.",
+        "A02"
+      ],
+      "infusion_duration": [
+        "Direct",
+        "High",
+        "30 min IV infusion.",
+        "The model uses the labeled infusion duration in hours.",
+        "A02"
+      ],
+      "daily_dose": [
+        "Direct",
+        "High",
+        "16 g piperacillin plus 2 g tazobactam daily in the nosocomial pneumonia regimen.",
+        "The label explicitly states the 16,000 mg daily piperacillin component. The model assumes adequate inhibition and omits other components.",
+        "A02"
+      ],
+      "Vss": [
+        "Derived",
+        "High",
+        "Healthy volunteer median Vss 11.8 L (range 9.06–30.6 L). Label mean volume 15.4 L for the 4.5 g combination.",
+        "The compartment sum of 18 L exceeds the median. The label volume is not specified as Vss.",
+        "A09 A02"
+      ],
+      "t12_beta": [
+        "Derived",
+        "High",
+        "Label mean 0.84 h after 4.5 g combination and range 0.7–1.2 h across studies. Healthy volunteer median 1.05 h with piperacillin.",
+        "The model terminal value exceeds the label range and study median.",
+        "A02 A09"
+      ]
+    },
+    "Meropenem": {
+      "CL": [
+        "Assumed",
+        "Moderate",
+        "Table 8 plasma clearance 280 mL/min (16.8 L/h) at 1 g and 205 mL/min (12.3 L/h) at 2 g.",
+        "The fixed 14 L/h falls between these dose-specific estimates. The US label inspected does not substantiate the project’s 200–287 mL/min range.",
+        "A03 A10"
+      ],
+      "Vc": [
+        "Assumed",
+        "Moderate",
+        "Mean central volume 12.4 L (SD 3.51 L).",
+        "The selected 11 L is within one standard deviation. The study is independent corroboration only.",
+        "A19"
+      ],
+      "Vp": [
+        "Assumed",
+        "Low",
+        "No comparable estimate located",
+        "The study reports intercompartmental rate constants. Combining group means would not recover the population mean Vp.",
+        "A19"
+      ],
+      "Q": [
+        "Assumed",
+        "Low",
+        "No comparable estimate located",
+        "The reported mean forward rate is 1.21 per hour. Its product with mean Vc does not identify mean Q.",
+        "A19"
+      ],
+      "fu": [
+        "Derived",
+        "High",
+        "Approximately 2% bound.",
+        "One minus the reported bound fraction yields 0.98.",
+        "A03"
+      ],
+      "infusion_duration": [
+        "Direct",
+        "High",
+        "Single 30 min IV study infusion. Label range 15–30 min.",
+        "The exact duration is independently corroborated in the adult PK table, within the US label range.",
+        "A03 A10"
+      ],
+      "daily_dose": [
+        "Derived",
+        "High",
+        "1 g IV every 8 h for adult intra-abdominal infections.",
+        "Three 1 g doses yield 3,000 mg/day. Reference amount only.",
+        "A03"
+      ],
+      "Vss": [
+        "Derived",
+        "High",
+        "Table 8 Vss 18.9 L at 1 g, 20.2 L at 500 mg and 15.8 L at 2 g.",
+        "The calculated 20 L is close to the 1 g study estimate.",
+        "A10"
+      ],
+      "t12_beta": [
+        "Derived",
+        "High",
+        "Approximately 1 h with normal renal function. Table 8 estimate 0.96 h at 1 g.",
+        "The calculated terminal value is longer than the healthy volunteer benchmark.",
+        "A03 A10"
+      ]
+    },
+    "Cefepime": {
+      "CL": [
+        "Derived",
+        "High",
+        "Mean total clearance 120 ± 8 mL/min (SD).",
+        "Multiplying the mean by 0.06 gives 7.2 L/h, matching the documented conversion.",
+        "A04"
+      ],
+      "Vc": [
+        "Assumed",
+        "Low",
+        "Mean Vcef 5.414 L (SD 2.692 L) in a three-compartment analysis.",
+        "The 10.5 L input lacks direct support. The comparison uses a different model and a combination product.",
+        "A20"
+      ],
+      "Vp": [
+        "Assumed",
+        "Low",
+        "No comparable estimate located",
+        "Neither the label total volume nor rate constants from a three-compartment model identify the 7.5 L input.",
+        "A04 A20"
+      ],
+      "Q": [
+        "Assumed",
+        "Low",
+        "No comparable estimate located",
+        "The independent three-compartment analysis reports transfer rates. These do not establish a single Q of 7.5 L/h.",
+        "A20"
+      ],
+      "fu": [
+        "Derived",
+        "High",
+        "Approximately 20% bound.",
+        "One minus the reported bound fraction yields 0.80.",
+        "A04"
+      ],
+      "infusion_duration": [
+        "Direct",
+        "High",
+        "30 min infusion in the PK study and approximately 30 min for adult administration.",
+        "The 0.5 h setting matches the adult IV protocol.",
+        "A04"
+      ],
+      "daily_dose": [
+        "Derived",
+        "High",
+        "2 g IV every 8 h for specified infections, including P. aeruginosa.",
+        "Three 2 g doses yield 6,000 mg/day. The label is indication specific.",
+        "A04"
+      ],
+      "Vss": [
+        "Derived",
+        "High",
+        "Mean Vss 18.0 ± 2.0 L.",
+        "The compartment sum matches the label mean. This does not identify how that volume was split.",
+        "A04"
+      ],
+      "t12_beta": [
+        "Derived",
+        "High",
+        "Mean half-life 2.0 ± 0.3 h (SD).",
+        "The calculated terminal phase lies within one reported standard deviation of the mean.",
+        "A04"
+      ]
+    },
+    "Gentamicin": {
+      "CL": [
+        "Assumed",
+        "Moderate",
+        "Median 4.58 L/h per 70 kg, range 4.31–5.12 L/h per 70 kg across adult models.",
+        "The 4.8 L/h setting is within the later review range. No exact derivation from the registry’s renal filtration comment was identified.",
+        "A11"
+      ],
+      "Vc": [
+        "Assumed",
+        "Low",
+        "No comparable estimate located",
+        "The total volume does not establish a central compartment size.",
+        "A05 A11"
+      ],
+      "Vp": [
+        "Assumed",
+        "Low",
+        "No comparable estimate located",
+        "The distribution volume does not establish a peripheral compartment size.",
+        "A05 A11"
+      ],
+      "Q": [
+        "Assumed",
+        "Low",
+        "No comparable estimate located",
+        "No intercompartmental clearance estimate supporting this choice was identified.",
+        "A05 A11"
+      ],
+      "fu": [
+        "Assumed",
+        "Moderate",
+        "Binding 0–30% depending on measurement method, implying fu 0.70–1.00.",
+        "The label supports low binding but does not establish the narrower range in the registry or a unique 0.90 value.",
+        "A05"
+      ],
+      "infusion_duration": [
+        "Direct",
+        "High",
+        "30 min in a healthy volunteer study. Label permits 0.5–2 h.",
+        "The selected duration is independently corroborated in the study, at the lower limit in the label.",
+        "A05 A17"
+      ],
+      "daily_dose": [
+        "Derived",
+        "High",
+        "Up to 5 mg/kg/day initially in three or four divided doses for life-threatening infections.",
+        "The upper daily amount times 70 kg gives 350 mg/day. This label does not establish the simulated once-daily schedule.",
+        "A05"
+      ],
+      "Vss": [
+        "Derived",
+        "High",
+        "Review estimate for distribution volume about 19.5 L per 70 kg in noncritically ill adults.",
+        "The sum is close. The review volume is a general comparator and does not uniquely represent two-compartment Vss.",
+        "A11"
+      ],
+      "t12_beta": [
+        "Derived",
+        "High",
+        "Mean elimination half-life 1.9 h in a single-dose healthy adult device study.",
+        "The calculated terminal phase is longer. Sampling and PK model differences limit the comparison.",
+        "A12"
+      ]
+    },
+    "Tobramycin": {
+      "CL": [
+        "Assumed",
+        "Low",
+        "M2 clearance coefficients 8.08 L/h for women and 9.39 L/h for men at 70 kg lean mass before age and creatinine adjustment.",
+        "Hennig requires covariates beyond 70 kg total weight. No mapping to 4.5 L/h is supplied. Independent blood clearance approximates 7.0 L/h from 6.6 mg/h divided by 0.94 mg/L.",
+        "A13 A14 A15"
+      ],
+      "Vc": [
+        "Assumed",
+        "Low",
+        "M2 central volume 20.1 L for women or 25.1 L for men per 70 kg lean weight.",
+        "A 12.5 L central volume cannot be reconstructed without lean mass and sex.",
+        "A13 A14"
+      ],
+      "Vp": [
+        "Assumed",
+        "Low",
+        "M2 peripheral volume 9.98 L per 70 kg lean weight.",
+        "The registry’s 7.5 L is not traced to a specified lean weight.",
+        "A13 A14"
+      ],
+      "Q": [
+        "Assumed",
+        "Low",
+        "M2 intercompartmental clearance 1.5 L/h at 70 kg lean weight, exponent 0.952.",
+        "The registry uses 4 L/h. Even 70 kg of lean mass would yield just 1.5 L/h in M2.",
+        "A13 A14"
+      ],
+      "fu": [
+        "Assumed",
+        "Low",
+        "Essentially no measurable binding by ultrafiltration, implying fu near 1.",
+        "A fixed 0.90 assumes 10% binding. The label does not provide that estimate.",
+        "A06"
+      ],
+      "infusion_duration": [
+        "Assumed",
+        "Moderate",
+        "Adult IV infusion over 20–60 min.",
+        "The selected 30 min is within the interval. No exact choice was documented in the registry.",
+        "A06"
+      ],
+      "daily_dose": [
+        "Derived",
+        "High",
+        "Up to 5 mg/kg/day initially in three or four divided doses for life-threatening infections.",
+        "The upper daily amount times 70 kg gives 350 mg/day. The simulated schedules are independent of this calculation.",
+        "A06"
+      ],
+      "Vss": [
+        "Derived",
+        "High",
+        "Calculated distribution volume 15–17 L in a volunteer study. M2 Vss coefficients sum to 30.08 L for women or 35.08 L for men per 70 kg lean mass.",
+        "The 20 L sum exceeds the general distribution-volume comparator. M2 uses lean mass and requires a subject profile for comparison.",
+        "A14 A15"
+      ],
+      "t12_beta": [
+        "Derived",
+        "High",
+        "Serum half-life 2 h with normal renal function.",
+        "The modeled terminal phase is longer. Serum half-life and the model’s slow eigenmode may reflect different sampling periods.",
+        "A06"
+      ]
+    },
+    "Amikacin": {
+      "CL": [
+        "Derived",
+        "High",
+        "Mean serum clearance about 100 mL/min and renal clearance 94 mL/min.",
+        "Multiplying the serum clearance by 0.06 gives 6 L/h, matching the registry conversion.",
+        "A07"
+      ],
+      "Vc": [
+        "Assumed",
+        "Low",
+        "No comparable estimate located",
+        "The total volume does not establish a central compartment size.",
+        "A07"
+      ],
+      "Vp": [
+        "Assumed",
+        "Low",
+        "No comparable estimate located",
+        "The distribution volume does not establish a peripheral compartment size.",
+        "A07"
+      ],
+      "Q": [
+        "Assumed",
+        "Low",
+        "No comparable estimate located",
+        "No intercompartmental clearance estimate supporting this choice was identified.",
+        "A07"
+      ],
+      "fu": [
+        "Assumed",
+        "Moderate",
+        "Serum binding 0–11% by ultrafiltration, implying fu 0.89–1.00.",
+        "The model’s 0.92 is a selected value within the interval.",
+        "A07"
+      ],
+      "infusion_duration": [
+        "Direct",
+        "High",
+        "30 min for the 500 mg healthy adult infusion study. Adult administration over 30–60 min.",
+        "The 0.5 h input matches the study and lower end of the labeled interval.",
+        "A07"
+      ],
+      "daily_dose": [
+        "Derived",
+        "High",
+        "15 mg/kg/day in two or three divided doses with normal renal function.",
+        "Multiplication by 70 kg gives 1,050 mg/day. The simulated q24h schedule is separate from this label basis.",
+        "A07"
+      ],
+      "Vss": [
+        "Derived",
+        "High",
+        "Label mean apparent volume 24 L. Healthy volunteer Vss estimates 0.34 and 0.30 L/kg, or 23.8 and 21 L at 70 kg.",
+        "The compartment sum matches the label volume numerically. The independent studies specifically report Vss.",
+        "A07 A21"
+      ],
+      "t12_beta": [
+        "Derived",
+        "High",
+        "Label mean serum half-life slightly above 2 h. Two-compartment healthy volunteer terminal estimates 2.3 and 1.9 h.",
+        "The modeled terminal phase is longer than both independent terminal estimates.",
+        "A07 A21"
+      ]
+    }
+  }
+}

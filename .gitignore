@@ -1,0 +1,32 @@
+# Local environments, caches and build products
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+*.dll
+*.dylib
+*.so
+*.o
+*.exe
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.Rproj.user/
+.Rhistory
+
+# Generated plots and submission materials
+plots/
+manuscript/
+submission_BDD/
+review_*/
+*.docx
+*.doc
+*.pdf
+*.png
+*.tiff
+*.zip
+~$*
